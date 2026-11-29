@@ -1,0 +1,10 @@
+15:33:36 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8256	     12	   1652	   9920	   26c0	distance.elf
+Finished building: default.size.stdout
+ 
+
+15:33:36 Build Finished. 0 errors, 0 warnings. (took 279ms)
+
