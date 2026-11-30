@@ -1032,3 +1032,579 @@ arm-none-eabi-size  distance.elf
    8256	     12	   1652	   9920	   26c0	distance.elf
 Finished building: default.size.stdout
  
+11:09:38 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+   8256	     12	   1652	   9920	   26c0	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+11:43:04 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32f1xx_hal_msp.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f1xx_hal_msp.d" -MT"Core/Src/stm32f1xx_hal_msp.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32f1xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32f1xx_it.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f1xx_it.d" -MT"Core/Src/stm32f1xx_it.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32f1xx_it.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:149:31: error: 'i' undeclared (first use in this function)
+  149 |                           for(i=999;i>=100;i--){
+      |                               ^
+../Core/Src/main.c:150:51: error: 'ccr1' undeclared (first use in this function)
+  150 |                                                   ccr1=i;
+      |                                                   ^~~~
+../Core/Src/main.c:158:31: error: 'j' undeclared (first use in this function)
+  158 |                           for(j=100;j>=999;j++){
+      |                               ^
+../Core/Src/main.c:159:51: error: 'ccr2' undeclared (first use in this function)
+  159 |                                                   ccr2=j;
+      |                                                   ^~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:45:34 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:152:33: warning: unsigned conversion from 'int' to 'uint8_t' {aka 'unsigned char'} changes value from '999' to '231' [-Woverflow]
+  152 |                           for(i=999;i>=100;i--){
+      |                                 ^~~
+../Core/Src/main.c:153:51: error: 'ccr1' undeclared (first use in this function); did you mean 'ccr'?
+  153 |                                                   ccr1=i;
+      |                                                   ^~~~
+      |                                                   ccr
+../Core/Src/main.c:162:51: error: 'ccr2' undeclared (first use in this function); did you mean 'ccr'?
+  162 |                                                   ccr2=j;
+      |                                                   ^~~~
+      |                                                   ccr
+../Core/Src/main.c:138:23: warning: unused variable 'ccr' [-Wunused-variable]
+  138 |           uint8_t i,j,ccr;
+      |                       ^~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:45:49 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:152:33: warning: unsigned conversion from 'int' to 'uint8_t' {aka 'unsigned char'} changes value from '999' to '231' [-Woverflow]
+  152 |                           for(i=999;i>=100;i--){
+      |                                 ^~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:47:03 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:152:33: warning: unsigned conversion from 'int' to 'uint8_t' {aka 'unsigned char'} changes value from '999' to '231' [-Woverflow]
+  152 |                           for(i=999;i<=100;i--){
+      |                                 ^~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:48:55 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:51:53 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:130:29: error: 'Channel' undeclared (first use in this function)
+  130 |   HAL_TIM_PWM_Start(&htim3, Channel);
+      |                             ^~~~~~~
+../Core/Src/main.c:130:29: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:53:12 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+In file included from ../Core/Inc/stm32f1xx_hal_conf.h:334,
+                 from ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:163:72: error: 'Channel' undeclared (first use in this function)
+  163 |                                           __HAL_TIM_SET_COMPARE(&htim3,Channel,ccr2);
+      |                                                                        ^~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:1395:6: note: in definition of macro '__HAL_TIM_SET_COMPARE'
+ 1395 |   (((__CHANNEL__) == TIM_CHANNEL_1) ? ((__HANDLE__)->Instance->CCR1 = (__COMPARE__)) :\
+      |      ^~~~~~~~~~~
+../Core/Src/main.c:163:72: note: each undeclared identifier is reported only once for each function it appears in
+  163 |                                           __HAL_TIM_SET_COMPARE(&htim3,Channel,ccr2);
+      |                                                                        ^~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:1395:6: note: in definition of macro '__HAL_TIM_SET_COMPARE'
+ 1395 |   (((__CHANNEL__) == TIM_CHANNEL_1) ? ((__HANDLE__)->Instance->CCR1 = (__COMPARE__)) :\
+      |      ^~~~~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:53:36 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+In file included from ../Core/Inc/stm32f1xx_hal_conf.h:334,
+                 from ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:163:72: error: 'YIM_CHANNEL_1' undeclared (first use in this function); did you mean 'TIM_CHANNEL_1'?
+  163 |                                           __HAL_TIM_SET_COMPARE(&htim3,YIM_CHANNEL_1,ccr2);
+      |                                                                        ^~~~~~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:1395:6: note: in definition of macro '__HAL_TIM_SET_COMPARE'
+ 1395 |   (((__CHANNEL__) == TIM_CHANNEL_1) ? ((__HANDLE__)->Instance->CCR1 = (__COMPARE__)) :\
+      |      ^~~~~~~~~~~
+../Core/Src/main.c:163:72: note: each undeclared identifier is reported only once for each function it appears in
+  163 |                                           __HAL_TIM_SET_COMPARE(&htim3,YIM_CHANNEL_1,ccr2);
+      |                                                                        ^~~~~~~~~~~~~
+../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h:1395:6: note: in definition of macro '__HAL_TIM_SET_COMPARE'
+ 1395 |   (((__CHANNEL__) == TIM_CHANNEL_1) ? ((__HANDLE__)->Instance->CCR1 = (__COMPARE__)) :\
+      |      ^~~~~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+11:54:05 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10448	     12	   1724	  12184	   2f98	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+12:14:06 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10448	     12	   1724	  12184	   2f98	distance.elf
+Finished building: default.size.stdout
+ 
+12:22:35 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10448	     12	   1724	  12184	   2f98	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+12:22:40 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10448	     12	   1724	  12184	   2f98	distance.elf
+Finished building: default.size.stdout
+ 
+12:30:09 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10444	     12	   1724	  12180	   2f94	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+12:30:19 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10444	     12	   1724	  12180	   2f94	distance.elf
+Finished building: default.size.stdout
+ 
+13:08:35 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10336	     12	   1724	  12072	   2f28	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:08:49 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10336	     12	   1724	  12072	   2f28	distance.elf
+Finished building: default.size.stdout
+ 
+13:11:31 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10336	     12	   1724	  12072	   2f28	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:11:34 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10336	     12	   1724	  12072	   2f28	distance.elf
+Finished building: default.size.stdout
+ 
+13:15:30 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:15:33 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+13:20:27 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+13:20:31 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+13:51:11 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:138:22: warning: unused variable 'j' [-Wunused-variable]
+  138 |           uint16_t i,j;
+      |                      ^
+../Core/Src/main.c:138:20: warning: unused variable 'i' [-Wunused-variable]
+  138 |           uint16_t i,j;
+      |                    ^
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10440	     12	   1724	  12176	   2f90	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:51:28 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10440	     12	   1724	  12176	   2f90	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:51:34 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10440	     12	   1724	  12176	   2f90	distance.elf
+Finished building: default.size.stdout
+ 
+13:53:42 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:53:46 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10344	     12	   1724	  12080	   2f30	distance.elf
+Finished building: default.size.stdout
+ 
+13:58:36 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:138:22: warning: unused variable 'j' [-Wunused-variable]
+  138 |           uint16_t i,j;
+      |                      ^
+../Core/Src/main.c:138:20: warning: unused variable 'i' [-Wunused-variable]
+  138 |           uint16_t i,j;
+      |                    ^
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  10408	     12	   1724	  12144	   2f70	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+13:58:54 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10408	     12	   1724	  12144	   2f70	distance.elf
+Finished building: default.size.stdout
+ 
+14:18:57 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.d" -MT"Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32f1xx_hal_msp.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f1xx_hal_msp.d" -MT"Core/Src/stm32f1xx_hal_msp.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32f1xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32f1xx_it.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f1xx_it.d" -MT"Core/Src/stm32f1xx_it.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32f1xx_it.o"
+arm-none-eabi-gcc "../Core/Src/system_stm32f1xx.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/system_stm32f1xx.d" -MT"Core/Src/system_stm32f1xx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/system_stm32f1xx.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:186:38: warning: pointer targets in passing argument 2 of 'HAL_UART_Transmit' differ in signedness [-Wpointer-sign]
+  186 |           HAL_UART_Transmit(&huart1, uart_buff, strlen(uart_buff), 1000);
+      |                                      ^~~~~~~~~
+      |                                      |
+      |                                      char *
+In file included from ../Core/Inc/stm32f1xx_hal_conf.h:338,
+                 from ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h:749:79: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'char *'
+  749 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
+      |                                                                ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:143:22: warning: unused variable 'j' [-Wunused-variable]
+  143 |           uint16_t i,j;
+      |                      ^
+../Core/Src/main.c:143:20: warning: unused variable 'i' [-Wunused-variable]
+  143 |           uint16_t i,j;
+      |                    ^
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  11904	     12	   1844	  13760	   35c0	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+14:19:40 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  11904	     12	   1844	  13760	   35c0	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+15:00:28 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:194:29: warning: passing argument 2 of 'snprintf' makes integer from pointer without a cast [-Wint-conversion]
+  194 |          snprintf(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~
+      |                             |
+      |                             char *
+In file included from ../Core/Src/main.c:25:
+C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/stdio.h:272:37: note: expected 'size_t' {aka 'unsigned int'} but argument is of type 'char *'
+  272 | int     snprintf (char *__restrict, size_t, const char *__restrict, ...)
+      |                                     ^~~~~~
+../Core/Src/main.c:194:53: error: incompatible type for argument 3 of 'snprintf'
+  194 |          snprintf(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                                                     ^~~~~~~~
+      |                                                     |
+      |                                                     float
+C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/stdio.h:272:45: note: expected 'const char * restrict' but argument is of type 'float'
+  272 | int     snprintf (char *__restrict, size_t, const char *__restrict, ...)
+      |                                             ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+15:04:26 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:193:53: warning: left-hand operand of comma expression has no effect [-Wunused-value]
+  193 |                  snprintf(uart_buff,sizeof(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                                                     ^
+../Core/Src/main.c:193:77: warning: left-hand operand of comma expression has no effect [-Wunused-value]
+  193 |                  snprintf(uart_buff,sizeof(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                                                                             ^
+../Core/Src/main.c:193:87: error: expected ')' before ';' token
+  193 |                  snprintf(uart_buff,sizeof(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                          ~                                                            ^
+      |                                                                                       )
+../Core/Src/main.c:193:18: error: too few arguments to function 'snprintf'
+  193 |                  snprintf(uart_buff,sizeof(uart_buff,"distance= %.2f cm\r\n",distance);
+      |                  ^~~~~~~~
+In file included from ../Core/Src/main.c:25:
+C:\ST\STM32CubeIDE_1.15.1\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.12.3.rel1.win32_1.0.100.202403111256\tools\bin/../lib/gcc/arm-none-eabi/12.3.1/../../../../arm-none-eabi/include/stdio.h:272:9: note: declared here
+  272 | int     snprintf (char *__restrict, size_t, const char *__restrict, ...)
+      |         ^~~~~~~~
+../Core/Src/main.c:194:92: error: expected ';' before '}' token
+  194 |                  HAL_UART_Transmit(&huart1, (uint8_t *)uart_buff, strlen(uart_buff), 1000);
+      |                                                                                            ^
+      |                                                                                            ;
+  195 |   }
+      |   ~                                                                                         
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j12 all" terminated with exit code 2. Build might be incomplete.
+15:08:38 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  15356	     92	   2180	  17628	   44dc	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+15:08:54 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15356	     92	   2180	  17628	   44dc	distance.elf
+Finished building: default.size.stdout
+ 
+15:16:27 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15356	     92	   2180	  17628	   44dc	distance.elf
+Finished building: default.size.stdout
+ 
+15:25:47 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  14192	     92	   2180	  16464	   4050	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
+15:25:51 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14192	     92	   2180	  16464	   4050	distance.elf
+Finished building: default.size.stdout
+ 
+15:26:06 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14192	     92	   2180	  16464	   4050	distance.elf
+Finished building: default.size.stdout
+ 
+15:26:10 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-size  distance.elf 
+   text	   data	    bss	    dec	    hex	filename
+  14192	     92	   2180	  16464	   4050	distance.elf
+Finished building: default.size.stdout
+ 
+15:27:39 **** Incremental Build of configuration Debug for project distance ****
+make -j12 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m3 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F103xB -c -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "distance.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\OK\Desktop\distance\distance\STM32F103C8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="distance.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: distance.elf
+ 
+arm-none-eabi-size  distance.elf 
+arm-none-eabi-objdump -h -S distance.elf  > "distance.list"
+   text	   data	    bss	    dec	    hex	filename
+  14192	     92	   2180	  16464	   4050	distance.elf
+Finished building: default.size.stdout
+ 
+Finished building: distance.list
+ 
